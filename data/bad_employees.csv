@@ -1,0 +1,8 @@
+id,name,type,amount,units
+E001,Asha Rao,fulltime,960000,
+E002,,parttime,25,80
+E003,Chen Wei,contractor,-200,15
+E004,Divya Nair,intern,500,
+E005,Evan Brooks,parttime,abc,60
+E001,Duplicate Person,fulltime,500000,
+E007,Gita Shah,parttime,22,400
